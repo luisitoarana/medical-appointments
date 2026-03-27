@@ -1,0 +1,44 @@
+[
+  {
+    "id": "sp1",
+    "name": "Cardiología",
+    "color": "#EF4444",
+    "icon": "❤️",
+    "createdAt": "2026-03-24T21:20:56.007Z"
+  },
+  {
+    "id": "sp2",
+    "name": "Pediatría",
+    "color": "#3B82F6",
+    "icon": "👶",
+    "createdAt": "2026-03-24T21:20:56.008Z"
+  },
+  {
+    "id": "sp3",
+    "name": "Neurología",
+    "color": "#8B5CF6",
+    "icon": "🧠",
+    "createdAt": "2026-03-24T21:20:56.008Z"
+  },
+  {
+    "id": "sp4",
+    "name": "Traumatología",
+    "color": "#F59E0B",
+    "icon": "🦴",
+    "createdAt": "2026-03-24T21:20:56.008Z"
+  },
+  {
+    "id": "sp5",
+    "name": "Dermatología",
+    "color": "#EC4899",
+    "icon": "🩺",
+    "createdAt": "2026-03-24T21:20:56.008Z"
+  },
+  {
+    "id": "sp6",
+    "name": "Medicina General",
+    "color": "#10B981",
+    "icon": "🏥",
+    "createdAt": "2026-03-24T21:20:56.008Z"
+  }
+]

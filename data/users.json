@@ -1,0 +1,18 @@
+[
+  {
+    "id": "1",
+    "username": "admin",
+    "password": "$2b$10$OrhR7UGUNfBls.2xA13iUesMlBdkJA0OqVyIzbp2JqNqQeuCZKdhq",
+    "name": "Administrador",
+    "role": "admin",
+    "createdAt": "2026-03-24T20:44:35.338Z"
+  },
+  {
+    "id": "56373ea2-886b-4b1c-97b9-af848240706f",
+    "username": "luis",
+    "password": "$2b$10$HspYMSbs6EF.vdIR0N3TU.rwa.Cpq1Vvwdz4NMPOQQ7ZzpqXSVvDO",
+    "name": "luis",
+    "role": "paciente",
+    "createdAt": "2026-03-24T23:39:28.941Z"
+  }
+]

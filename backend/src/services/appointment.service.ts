@@ -7,18 +7,22 @@ import {
   UpdateAppointmentDto,
 } from "../models/appointment.model";
 
-/** Return all appointments ordered by creation date (newest first) */
-export const getAll = (): Appointment[] =>
-  readStore().sort(
+/** Return all appointments ordered by creation date (newest first).
+ *  If userId is provided, only return that user's appointments. */
+export const getAll = (userId?: string): Appointment[] => {
+  const all = readStore().sort(
     (a, b) => new Date(b.createdAt).getTime() - new Date(a.createdAt).getTime()
   );
+  if (userId) return all.filter((a) => a.createdBy === userId);
+  return all;
+};
 
 /** Find a single appointment by ID */
 export const getById = (id: string): Appointment | undefined =>
   readStore().find((a) => a.id === id);
 
 /** Create and persist a new appointment */
-export const create = (data: CreateAppointmentDto): Appointment => {
+export const create = (data: CreateAppointmentDto, createdBy?: string): Appointment => {
   const appointments = readStore();
 
   const newAppointment: Appointment = {
@@ -29,6 +33,7 @@ export const create = (data: CreateAppointmentDto): Appointment => {
     reason: data.reason,
     status: "pendiente",
     createdAt: new Date().toISOString(),
+    ...(createdBy ? { createdBy } : {}),
   };
 
   appointments.push(newAppointment);

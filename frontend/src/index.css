@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+html {
+  font-family: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+@media print {
+  /* Hide sidebar, topbar and non-printable elements */
+  aside,
+  header,
+  .print\:hidden {
+    display: none !important;
+  }
+
+  /* Remove sidebar offset */
+  .ml-\[72px\] {
+    margin-left: 0 !important;
+  }
+
+  body,
+  html {
+    background: white !important;
+  }
+
+  main {
+    padding: 0 !important;
+  }
+
+  /* Show print-only blocks */
+  .hidden.print\:block {
+    display: block !important;
+  }
+}
